@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'IBM Plex Sans Thai', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    background-color: #f7f4f4;
+}
+
+/* 1. Banner */
+.banner {
+    height: 100vh;
+
+    /* รูปพื้นหลังเกี่ยวกับเกม */
+    background: 
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1920&auto=format&fit=crop")
+        no-repeat center center/cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    color: #00ffe5; /* เปลี่ยนเป็นสี Neon ฟ้า */
+}
+
+.banner-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background: #ff4c60;
+    padding: 12px 25px;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e63e50;
+}
+
+/* Section */
+.section {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* 3. Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+
+/* 4. Cards */
+.card img {
+    width: 140px;        
+    height: 200px;       
+    object-fit: cover;   
+    border-radius: 10px;
+    margin: 0 auto 15px;
+    display: block;
+}
+
+
+
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* 5. Footer */
+footer {
+    background: #222;
+    color: white;
+    padding: 30px 10%;
+    text-align: center;
+}
+
+footer .social a {
+    color: #ff4c60;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+/* 6. Plus One */
+.plus-one {
+    text-align: center;   /* ทำให้ข้อความอยู่กลาง */
+}
+
+.plus-one p {
+    text-align: center;   /* บังคับให้อยู่กลาง */
+    margin-bottom: 20px;
+}
+
+
+/* จัดไอคอนให้อยู่กลาง */
+.plus-one .social {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+/* ลดขนาดไอคอน */
+.plus-one .social img {
+    width: 60px;      /* ปรับขนาดตรงนี้ */
+    height: 60px;
+    object-fit: contain;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.plus-one .social img:hover {
+    transform: scale(1.15);
+}
